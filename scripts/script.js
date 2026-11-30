@@ -4,7 +4,6 @@ function creadorDeCuadrados(cantidad) {
     for (let i = 0; i < cantidad; i++) {
         const fila = document.createElement("div");
         fila.classList.add("fila");
-        //fila.textContent = `fila: ${i+1}`
         contenedor.appendChild(fila);
         for (let j = 0; j < cantidad; j++) {
             const cuadrado = document.createElement("div");
@@ -13,4 +12,11 @@ function creadorDeCuadrados(cantidad) {
         }
     }
 }
+
 creadorDeCuadrados(16);
+
+contenedor.addEventListener("mouseover", (e)=>{
+    if(e.target.classList.contains("cuadrado")){
+       e.target.style.backgroundColor="pink";
+    }
+})
